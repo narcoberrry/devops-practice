@@ -1,6 +1,6 @@
 {
   "name": "@narcoberrry/devops-practice",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "GitHub Packages & DevOps Practice",
   "main": "index.js",
   "scripts": {
